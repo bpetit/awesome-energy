@@ -20,6 +20,7 @@ Based on my personnal researches. For environmental impact of ICT (final energy/
 - [Pour une sobriété numérique - The Shift Projectl](https://theshiftproject.org/article/pour-une-sobriete-numerique-rapport-shift/)
 - [http://gauthierroussilhe.com/fr/posts/convert-low-tech](http://gauthierroussilhe.com/fr/posts/convert-low-tech#energy)
 - [Data Centres and Data Transmission Networks](https://www.iea.org/reports/data-centres-and-data-transmission-networks#resources)
+- [Machine Learning for Renewable-Powered Data Centers and AI Workloads: Sustainability Evidence from Simulation to Field (Sustainability, 2026)](https://www.mdpi.com/2071-1050/18/23/12320)
 - [The carbon footprint of streaming video: fact-checking the headlines](https://www.iea.org/commentaries/the-carbon-footprint-of-streaming-video-fact-checking-the-headlines)
 - [Digitalization and energy](https://www.iea.org/reports/digitalisation-and-energy)
 - [MOOC INR - Sensibilisation au numérique responsable](https://www.academie-nr.org/sensibilisation/#/)
